@@ -1,0 +1,20 @@
+{
+  "name": "aws_sso_util",
+  "package": "aws-sso-util",
+  "version": "1.0.0",
+  "title": "مكتبة aws_sso_util للغة APL",
+  "description": "مكتبة aws_sso_util للغة APL. كلمات عربية للغة APL تلف حزمة aws_sso_util.",
+  "entry": "aws_sso_util_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-sso-util"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_sso_util"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_sso_util"
+}
