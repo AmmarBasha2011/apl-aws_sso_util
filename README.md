@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة aws_sso_util للغة APL
 
 مكتبة aws_sso_util للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aws_sso_util`.
